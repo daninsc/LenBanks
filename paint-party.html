@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Len Banks Art — Paint Parties in Charleston, SC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800;900&family=Kaushan+Script&family=Permanent+Marker&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<!-- ===== painterly SVG filters (rough/torn edges) ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="9"/></filter>
+  <filter id="rougher"><feTurbulence type="fractalNoise" baseFrequency="0.018 0.022" numOctaves="3" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="22"/></filter>
+  <filter id="torn"><feTurbulence type="fractalNoise" baseFrequency="0.014 0.016" numOctaves="2" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="7"/></filter>
+</svg>
+
+<!-- ===== NAV ===== -->
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="index.html" class="brand" aria-label="Len Banks Art home">
+      <span class="b1">LEN</span><span class="b2">BANKS</span><span class="b3">ART</span>
+    </a>
+    <nav class="nav-links" id="navlinks">
+      <a href="index.html">Fine Art</a>
+      <a href="#how">How It Works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#corporate">Teams</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#book">Book</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#book" class="btn">Reserve Your Date</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <span class="splat" style="width:120px;height:120px;background:var(--purple);opacity:.16;top:8%;left:-30px"></span>
+  <span class="splat" style="width:70px;height:70px;background:var(--gold);opacity:.22;bottom:14%;left:46%"></span>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="kicker reveal in">Uncork your</p>
+      <span class="script-word reveal in d1">Creativity</span>
+      <p class="h-sub reveal in d1">And bring the ultimate</p>
+      <h1 class="h-party reveal in d2"><span class="swipe">Paint Party</span></h1>
+      <p class="h-squad reveal in d2">Right to your squad!</p>
+      <div class="hero-cta reveal in d3">
+        <a href="#book" class="btn lg">Reserve Your Date</a>
+        <a href="#how" class="btn ghost lg">See How It Works</a>
+      </div>
+      <p class="hero-note reveal in d4">🎨 <span><b>No talent required.</b> Len brings everything — you bring your favorite people.</span></p>
+      <div class="trust reveal in d4">
+        <span class="pill"><span class="dot" style="background:var(--purple)"></span>All supplies included</span>
+        <span class="pill"><span class="dot" style="background:var(--teal)"></span>You keep your painting</span>
+        <span class="pill"><span class="dot" style="background:var(--orange)"></span>Hosted at your place</span>
+      </div>
+    </div>
+
+    <div class="photo-frame reveal in d2">
+      <span class="tape"></span>
+      <img class="ph ph-mask" src="assets/party.png" alt="Friends laughing and painting together at a Len Banks paint party">
+      <img class="ph2" src="assets/len-group.png" alt="Len Banks with guests holding their finished Charleston paintings">
+      <div class="badge-spin"><span>From<br><b>$400</b><br>per party</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MARQUEE ===== -->
+<div class="marquee" aria-hidden="true">
+  <div class="track" id="marq1">
+    <span class="item">Paint &amp; Sip</span><span class="item">Birthdays</span><span class="item">Team Nights</span><span class="item">Girls' Night</span><span class="item">Guys Welcome</span><span class="item">No Experience Needed</span><span class="item">Take Home Your Art</span>
+    <span class="item">Paint &amp; Sip</span><span class="item">Birthdays</span><span class="item">Team Nights</span><span class="item">Girls' Night</span><span class="item">Guys Welcome</span><span class="item">No Experience Needed</span><span class="item">Take Home Your Art</span>
+  </div>
+</div>
+
+<!-- ===== NO EXPERIENCE / VALUE ===== -->
+<section class="band paper2" id="why">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">No experience? No problem.</span>
+      <h2>Len brings the vibes,<br>the guidance &amp; <span class="swipe purple">the&nbsp;fun</span></h2>
+      <p>Whether you're celebrating a birthday, a team milestone, or just need a solid night out with the crew — artist and facilitator Len Banks has you covered, step by step.</p>
+    </div>
+    <div class="values">
+      <div class="vcard reveal">
+        <div class="ic" style="background:var(--purple)">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18 2 2 0 0 0 1.4-3.4 2 2 0 0 1 1.4-3.4H17a4 4 0 0 0 4-4 7 7 0 0 0-9-7.2"/><circle cx="7.5" cy="11" r="1.2" fill="currentColor"/><circle cx="9.5" cy="7" r="1.2" fill="currentColor"/><circle cx="14" cy="6.5" r="1.2" fill="currentColor"/></svg>
+        </div>
+        <h3>Guided, start to finish</h3>
+        <p>Len walks the whole room through every brushstroke. You'll be amazed at what you make in one sitting.</p>
+      </div>
+      <div class="vcard reveal d1">
+        <div class="ic" style="background:var(--teal)">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 11V3l5 4-5 4Z"/><path d="M4 21s1-5 8-5 8 5 8 5"/><circle cx="9" cy="7" r="4"/></svg>
+        </div>
+        <h3>Everyone's invited</h3>
+        <p>Guys and girls alike. Total beginners, doodlers, and self-proclaimed "can't draw a stick figure" types all welcome.</p>
+      </div>
+      <div class="vcard reveal d2">
+        <div class="ic" style="background:var(--orange)">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16"/><path d="M6 19V9l6-5 6 5v10"/><path d="M9 19v-5h6v5"/></svg>
+        </div>
+        <h3>At your place</h3>
+        <p>Your home, office, clubhouse, or backyard. Len comes to you and sets the whole creative scene up.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HOW IT WORKS ===== -->
+<section class="band" id="how">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">How it works</span>
+      <h2>Four steps to a<br>full-color night</h2>
+      <p>From "we should do something fun" to canvases drying on the table — it's genuinely this easy.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="n">01</div><h3>Gather your crew</h3><p>Pick a date and round up your people — 8 painters is the sweet spot, more is welcome.</p></div>
+      <div class="step reveal d1"><div class="n">02</div><h3>Pick your spot</h3><p>Host it wherever you like. All you need is a table and some good energy.</p></div>
+      <div class="step reveal d2"><div class="n">03</div><h3>Len brings it all</h3><p>Canvases, paints, brushes, aprons, easels and step-by-step instruction — handled.</p></div>
+      <div class="step reveal d3"><div class="n">04</div><h3>Paint, laugh, keep it</h3><p>Everyone leaves with a finished painting and a story. Frame-worthy memories included.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PRICING + INCLUDED ===== -->
+<section class="band paper2" id="pricing">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Simple pricing</span>
+      <h2>One flat rate.<br>Zero surprises.</h2>
+      <p>Everything you need for a great party is baked in. Just add your people and a place to set up.</p>
+    </div>
+    <div class="price-grid">
+      <div class="price-card reveal">
+        <span class="splat-pc"></span>
+        <span class="tag">Paint Party — starting at</span>
+        <div class="amt">$400<small> / party</small></div>
+        <p class="for">for up to <b style="color:#fff">8 painters</b></p>
+        <div class="price-rows">
+          <div class="row"><span>Each additional painter</span><b>+ $50</b></div>
+          <div class="row"><span>All painting supplies</span><b>Included</b></div>
+          <div class="row"><span>Expert, guided instruction</span><b>Included</b></div>
+          <div class="row"><span>Location</span><b>Your choice</b></div>
+        </div>
+        <div style="margin-top:30px"><a href="#book" class="btn gold lg" style="width:100%;justify-content:center">Reserve Your Date</a></div>
+      </div>
+
+      <div class="included">
+        <div class="inc-item reveal">
+          <span class="check">✓</span>
+          <div><h4>Every supply, handled</h4><p>Canvases, quality paints, brushes, palettes, easels and aprons — all brought to you and set up.</p></div>
+        </div>
+        <div class="inc-item reveal d1">
+          <span class="check">✓</span>
+          <div><h4>Expert instruction</h4><p>A real working artist leading the room so every guest finishes a painting they're proud of.</p></div>
+        </div>
+        <div class="inc-item reveal d2">
+          <span class="check">✓</span>
+          <div><h4>All the fun</h4><p>Len throws in the good vibes and easy energy — you just bring your favorite people and your drinks.</p></div>
+        </div>
+        <div class="inc-item reveal d3">
+          <span class="check">✓</span>
+          <div><h4>A painting to keep</h4><p>Everyone walks away with their own original canvas — a souvenir from the night that actually lasts.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal" style="margin-top:8px">
+      <p class="eyebrow" style="color:var(--ink);margin-top:46px">Perfect for</p>
+      <div class="chips">
+        <span class="chip">Birthdays</span>
+        <span class="chip">Team milestones</span>
+        <span class="chip">Girls' night</span>
+        <span class="chip">Date nights</span>
+        <span class="chip">Bachelorette parties</span>
+        <span class="chip">Family gatherings</span>
+        <span class="chip">Holiday parties</span>
+        <span class="chip">Just because</span>
+      </div>
+      <p class="finenote">Refreshments and drinks are provided by the organizer if hosted at a home or office. If your venue is a restaurant or bar, guests are encouraged to purchase from them.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CORPORATE ===== -->
+<section class="band brandp" id="corporate">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Corporate &amp; team events</span>
+      <h2>Ditch the standard<br>happy hour</h2>
+      <p>Looking for a unique way to boost morale, spark collaboration, or celebrate a win? A private paint party gets everyone — men and women alike — tapping into their creative side. Fun, inclusive, and genuinely engaging.</p>
+    </div>
+    <div class="bens">
+      <div class="ben reveal"><div class="bn">01</div><h3>Boost morale</h3><p>A real break from the routine that leaves the whole team loosened up, laughing, and proud of what they made.</p></div>
+      <div class="ben reveal d1"><div class="bn">02</div><h3>Spark collaboration</h3><p>Side by side at the easel, people connect differently than they ever do in a conference room.</p></div>
+      <div class="ben reveal d2"><div class="bn">03</div><h3>Celebrate wins</h3><p>Mark a launch, a milestone, or a great quarter with something they'll actually remember — and hang on the wall.</p></div>
+    </div>
+    <div class="corp-cta reveal">
+      <a href="#book" class="btn gold lg">Plan a team event</a>
+      <span class="note">Packages start at <b style="color:#fff">$400</b> for up to 8 painters · just $50 each additional. Materials &amp; expert guidance included.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section class="band ink" id="gallery">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">The good times</span>
+      <h2>What a Len Banks<br>night looks like</h2>
+      <p>Real parties, real beginners, real "I can't believe I painted that" moments — plus a peek at Len's own work.</p>
+    </div>
+    <div class="gallery">
+      <div class="gtile big reveal"><img src="assets/party.png" alt="Guests painting and laughing at a paint party"><span class="cap">Squad goals, in progress</span></div>
+      <div class="gtile tall reveal d1"><img src="https://www.lenbanks.com/wp-content/uploads/2025/01/2018-09-08-Weathered-Tree-edited.jpg" alt="Seascape painting by Len Banks" loading="lazy"><span class="cap">Len's work · Seascapes</span></div>
+      <div class="gtile tall reveal d2"><img src="assets/len-group.png" alt="Len Banks with two guests holding finished Charleston paintings"><span class="cap">You keep what you paint</span></div>
+      <div class="gtile wide reveal d1"><img src="https://www.lenbanks.com/wp-content/uploads/2025/01/IMG_1066-edited-scaled.jpeg" alt="Lowcountry landscape painting by Len Banks" loading="lazy"><span class="cap">Len's work · Lowcountry landscapes</span></div>
+      <div class="gtile sm reveal d2"><img src="https://www.lenbanks.com/wp-content/uploads/2019/10/2019-07-29-Flower-Pot-1-no-signature-1024x1024.jpg" alt="Still life painting by Len Banks" loading="lazy"><span class="cap">Still life</span></div>
+      <div class="gtile sm reveal d3"><img src="https://www.lenbanks.com/wp-content/uploads/2025/01/IMG_1231-edited-scaled.jpeg" alt="Original painting by Len Banks" loading="lazy"><span class="cap">From the studio</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT LEN ===== -->
+<section class="band" id="about">
+  <div class="wrap about-grid">
+    <div class="about-photo reveal">
+      <span class="tape" style="left:24%"></span>
+      <img class="ph-mask" src="assets/len-group.png" alt="Artist Len Banks with paint party guests">
+    </div>
+    <div class="about-copy reveal d1">
+      <span class="eyebrow">Meet your artist</span>
+      <h2>Hi, I'm Len.</h2>
+      <p class="lead">I'm a Charleston, SC artist who paints local landscapes in watercolor and oil — and I love getting other people painting too.</p>
+      <p>Being an artist is a big part of who I am, but my favorite part is the room: the laughing, the "wait, mine actually looks good," the table covered in color. I bring all the supplies, walk everyone through it step by step, throw in a little fun, and you walk away with a painting — no talent required.</p>
+      <p>When I'm not leading a party, you'll find me at the easel or helping folks find their next home around Charleston. Either way, I'd love to make your night a great one.</p>
+      <span class="sig">— Len Banks</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BOOKING ===== -->
+<section class="band ink" id="book">
+  <span class="splat" style="width:160px;height:160px;background:var(--teal);opacity:.18;top:10%;right:4%"></span>
+  <div class="wrap book-grid">
+    <div class="contact-col reveal">
+      <span class="eyebrow">Let's party</span>
+      <h2 style="margin-top:14px">Spots fill up fast.</h2>
+      <p>Tell me a little about your group and I'll get back to you with available dates. Let's get those canvases ready.</p>
+      <div class="contact-list">
+        <div class="cline">
+          <span class="ic" style="background:var(--gold);color:var(--ink)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8.1 9.6a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg>
+          </span>
+          <div><div class="lab">Call or text</div><a class="val" href="tel:+18437435121">(843) 743-5121</a></div>
+        </div>
+        <div class="cline">
+          <span class="ic" style="background:var(--purple)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/><path d="M9 15h6M9 18h4"/></svg>
+          </span>
+          <div><div class="lab">Request online</div><a class="val" href="https://docs.google.com/forms/d/e/1FAIpQLSdJhi7w4a6Wb0HvMlx90UHcuzhD6cq_BUwG1WJvopAKy2iNTQ/viewform" target="_blank" rel="noopener">Len's date-request form</a></div>
+        </div>
+        <div class="cline">
+          <span class="ic" style="background:var(--teal)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          </span>
+          <div><div class="lab">Based in</div><span class="val">Charleston, South Carolina</span></div>
+        </div>
+      </div>
+      <a href="https://www.lenbanks.com/paintparty/" class="btn gold" target="_blank" rel="noopener">Visit lenbanks.com/paintparty</a>
+    </div>
+
+    <div class="form-card reveal d1" id="formCard">
+      <form id="bookForm" novalidate>
+        <div class="field">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" placeholder="First &amp; last" required>
+          <span class="msg">Please add your name.</span>
+        </div>
+        <div class="row2">
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@email.com" required>
+            <span class="msg">Add a valid email.</span>
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" placeholder="(843) 000-0000">
+            <span class="msg">Add a phone number.</span>
+          </div>
+        </div>
+        <div class="row2">
+          <div class="field">
+            <label for="date">Preferred date</label>
+            <input id="date" name="date" type="date">
+            <span class="msg">Pick a date.</span>
+          </div>
+          <div class="field">
+            <label for="size">Group size</label>
+            <select id="size" name="size" required>
+              <option value="">Select…</option>
+              <option>Up to 8 painters</option>
+              <option>9–12 painters</option>
+              <option>13–20 painters</option>
+              <option>20+ painters</option>
+            </select>
+            <span class="msg">Choose a group size.</span>
+          </div>
+        </div>
+        <div class="field">
+          <label for="occasion">What's the occasion?</label>
+          <select id="occasion" name="occasion">
+            <option value="">Select…</option>
+            <option>Birthday</option><option>Team / work event</option><option>Girls' night</option>
+            <option>Bachelorette</option><option>Family gathering</option><option>Holiday party</option><option>Just for fun</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="notes">Anything else? (location, vibe, questions)</label>
+          <textarea id="notes" name="notes" rows="3" placeholder="We'd love a sunset-over-the-bridge theme at my place in West Ashley…"></textarea>
+        </div>
+        <div class="form-foot">
+          <button type="submit" class="btn lg" style="width:100%;justify-content:center">Send my party request</button>
+          <p style="text-align:center;font-size:13.5px;color:var(--muted);margin-top:14px">Prefer Google Forms? <a href="https://docs.google.com/forms/d/e/1FAIpQLSdJhi7w4a6Wb0HvMlx90UHcuzhD6cq_BUwG1WJvopAKy2iNTQ/viewform" target="_blank" rel="noopener" style="color:var(--purple);font-weight:700;text-decoration:underline">Request a date here →</a></p>
+        </div>
+      </form>
+      <div class="form-ok">
+        <div style="font-size:46px">🎉</div>
+        <div class="big">Request sent!</div>
+        <p style="color:var(--muted)">Thanks — Len will reach out shortly with available dates. Keep an eye on your inbox (and phone).</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="foot-marq" aria-hidden="true">
+    <div class="track" id="marq2">
+      <span class="item">#PaintParty</span><span class="item">#LenBanksArt</span><span class="item">#PaintAndSip</span><span class="item">#GroupActivities</span><span class="item">#CreativeVibes</span><span class="item">#NightOut</span>
+      <span class="item">#PaintParty</span><span class="item">#LenBanksArt</span><span class="item">#PaintAndSip</span><span class="item">#GroupActivities</span><span class="item">#CreativeVibes</span><span class="item">#NightOut</span>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="foot-main">
+      <div>
+        <div class="foot-brand">LEN BANKS<br><span class="b3">ART</span></div>
+        <p style="color:color-mix(in srgb,var(--paper) 66%,transparent);max-width:34ch;margin-top:16px">Paint parties &amp; original art from Charleston, South Carolina. No talent required.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h5>Explore</h5>
+          <a href="#how">How it works</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#corporate">Team events</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#about">Meet Len</a>
+        </div>
+        <div class="foot-col">
+          <h5>Book a party</h5>
+          <a href="#book">Reserve a date</a>
+          <a href="tel:+18437435121">(843) 743-5121</a>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSdJhi7w4a6Wb0HvMlx90UHcuzhD6cq_BUwG1WJvopAKy2iNTQ/viewform" target="_blank" rel="noopener">Request-a-date form</a>
+          <a href="https://www.lenbanks.com/paintparty/" target="_blank" rel="noopener">lenbanks.com/paintparty</a>
+        </div>
+        <div class="foot-col">
+          <h5>Len Banks · fine art</h5>
+          <a href="https://www.lenbanks.com/paintings/" target="_blank" rel="noopener">Paintings</a>
+          <a href="https://www.lenbanks.com/about/" target="_blank" rel="noopener">About</a>
+          <a href="https://www.lenbanks.com/contact/" target="_blank" rel="noopener">Contact</a>
+          <a href="https://www.lenbanks.com/" target="_blank" rel="noopener">lenbanks.com</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 Len Banks Art. All rights reserved.</span>
+      <span>Charleston, SC · Paint &amp; Sip · Group Activities</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>

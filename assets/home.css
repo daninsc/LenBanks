@@ -1,0 +1,90 @@
+/* ============================================================
+   LEN BANKS — fine art homepage (redesign of lenbanks.com)
+   Shares :root tokens + nav/btn/eyebrow/reveal/marquee/footer
+   from styles.css. Calmer, gallery-forward variant.
+   ============================================================ */
+
+/* brand lockup variant: "fine art" sublabel */
+.brand .b3.fineart{letter-spacing:.42em;color:var(--muted)}
+
+/* ---------- Hero ---------- */
+.home-hero{position:relative;padding:clamp(40px,6vw,82px) 0 clamp(48px,7vw,92px);overflow:hidden}
+.home-hero .grid{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(30px,5vw,66px);align-items:center}
+.home-hero h1{font-family:var(--display);text-transform:uppercase;font-size:clamp(46px,7.4vw,96px);line-height:.92;margin:.12em 0 0}
+.home-hero .script{font-family:var(--script);color:var(--purple);text-transform:none;
+  font-size:clamp(72px,13vw,168px);display:block;line-height:.72;margin:.04em 0 .04em -.02em}
+.home-hero .lead-lg{font-size:clamp(18px,2.1vw,23px);color:var(--muted);margin-top:26px;max-width:44ch;line-height:1.55}
+.home-hero .hero-cta{margin-top:30px}
+.frame-cap{position:relative}
+.frame-cap img{width:100%;border-radius:4px;box-shadow:0 30px 60px -28px rgba(23,18,14,.55)}
+.frame-cap .cap{margin-top:14px;font-family:ui-monospace,Menlo,monospace;font-size:12.5px;letter-spacing:.04em;
+  color:var(--muted);display:flex;align-items:center;gap:9px}
+.frame-cap .cap::before{content:"";width:22px;border-top:2px solid var(--gold)}
+
+/* ---------- Artist statement ---------- */
+.statement{max-width:880px;margin:0 auto;text-align:center}
+.statement .breathe{font-family:var(--script);color:var(--purple);font-size:clamp(40px,6vw,76px);line-height:.9;display:block;margin-bottom:8px}
+.statement p{font-size:clamp(18px,2vw,23px);line-height:1.7;color:var(--ink);margin-bottom:22px;text-wrap:pretty}
+.statement p.muted{color:var(--muted)}
+.statement .pull{font-family:var(--heavy);font-weight:800;font-size:clamp(24px,3.4vw,40px);line-height:1.18;
+  letter-spacing:-.01em;color:var(--ink);margin:34px auto;max-width:20ch;text-transform:none}
+.statement .pull em{font-family:var(--script);font-weight:400;font-style:normal;color:var(--purple);font-size:1.18em}
+.sig-row{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:30px}
+.sig-row .sig{font-family:var(--marker);font-size:30px;color:var(--ink);transform:rotate(-3deg)}
+.sig-row .role{font-family:var(--heavy);font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+
+/* ---------- Collections ---------- */
+.collections{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:172px;gap:18px}
+.col-tile{position:relative;overflow:hidden;border-radius:5px;display:block;background:var(--ink);isolation:isolate}
+.col-tile img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1);display:block}
+.col-tile:hover img{transform:scale(1.06)}
+.col-tile::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(15,11,8,.82),rgba(15,11,8,.05) 55%,transparent);z-index:1}
+.col-tile .meta{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:22px 24px;display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.col-tile .meta h3{font-family:var(--display);text-transform:uppercase;font-size:clamp(24px,2.6vw,34px);color:#fff;line-height:.9}
+.col-tile .meta .go{flex:none;width:40px;height:40px;border-radius:50%;background:var(--gold);color:var(--ink);
+  display:grid;place-items:center;font-weight:900;transform:translateY(4px);opacity:0;transition:.3s}
+.col-tile:hover .meta .go{transform:none;opacity:1}
+.col-tile.feature{grid-column:span 6;grid-row:span 2}
+.col-tile.half{grid-column:span 6;grid-row:span 1}
+.col-tile.third{grid-column:span 4;grid-row:span 1}
+.col-tile.t6{grid-column:span 6}
+@media (max-width:760px){
+  .collections{grid-auto-rows:150px}
+  .col-tile.feature{grid-column:span 12}
+  .col-tile.half,.col-tile.third,.col-tile.t6{grid-column:span 6}
+}
+
+/* ---------- Paint party cross-promo ---------- */
+.promo{position:relative;overflow:hidden;background:var(--purple);color:#fff}
+.promo .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,56px);align-items:center;
+  padding:clamp(54px,7vw,90px) var(--gut)}
+.promo .eyebrow{color:var(--gold)}
+.promo .eyebrow::before{border-color:#fff}
+.promo h2{font-family:var(--display);text-transform:uppercase;font-size:clamp(38px,5.6vw,72px);line-height:.92;margin:.16em 0 .26em}
+.promo .script{font-family:var(--script);text-transform:none;color:var(--gold);display:inline-block;transform:rotate(-2deg)}
+.promo p{font-size:clamp(17px,2vw,20px);color:rgba(255,255,255,.85);max-width:48ch;margin-bottom:30px}
+.promo-photo{position:relative}
+.promo-photo img{width:100%;border-radius:6px;border:5px solid #fff;transform:rotate(2deg);
+  box-shadow:0 26px 50px -24px rgba(0,0,0,.6)}
+.promo .splat{filter:url(#rougher)}
+
+/* ---------- Newsletter ---------- */
+.news-wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,60px);align-items:center}
+.news-form{display:grid;gap:14px}
+.news-form .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.news-form input{width:100%;font-family:var(--body);font-size:16px;padding:14px 16px;border:2px solid rgba(255,255,255,.2);
+  border-radius:4px;background:rgba(255,255,255,.06);color:var(--paper)}
+.news-form input::placeholder{color:color-mix(in srgb,var(--paper) 50%,transparent)}
+.news-form input:focus{outline:none;border-color:var(--gold)}
+.news .small{font-size:13.5px;color:color-mix(in srgb,var(--paper) 58%,transparent);margin-top:6px}
+.news-ok{display:none;font-family:var(--heavy);font-weight:800;color:var(--gold)}
+.news-form.sent input,.news-form.sent button{display:none}
+.news-form.sent .news-ok{display:block}
+
+@media (max-width:880px){
+  .home-hero .grid{grid-template-columns:1fr;gap:34px}
+  .frame-cap{max-width:540px}
+  .promo .wrap{grid-template-columns:1fr}
+  .promo-photo{max-width:480px}
+  .news-wrap{grid-template-columns:1fr}
+}
